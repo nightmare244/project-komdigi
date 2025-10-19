@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="tes2.php" method="post">
+        <table>
+            <tr>
+                <td><label for="nilaiuts">nilaiuts:</label> </td>
+                <td><input type="number" id="nilaiuts" name="nilaiuts" placeholder="nilaiuts" max="100" <?php echo isset($_POST['nilaiuts']) ? $_POST['nilaiuts'] : ''; ?></td>
+                </tr> 
+            <tr>
+                <td><label for="nilaiuas">nilaiuas:</label></td>
+                <td><input type="number" id="nilaiuas" name="nilaiuas" placeholder="nilaiuas" max="100" <?php echo isset($_POST['nilaiuas']) ? $_POST['nilaiuas'] : ''; ?></td> 
+            </tr>
+            <tr>
+                <td><label for="nilaitugas">nilaitugas:</label></td>
+                <td><input type="number" id="nilaitugas" name="nilaitugas" placeholder="nilaitugas" max="100" <?php echo isset($_POST['nilaitugas']) ? $_POST['nilaitugas'] : ''; ?></td>
+            </tr>
+        </table>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
